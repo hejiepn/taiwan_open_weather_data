@@ -89,7 +89,7 @@
    "fails": 0
   }
  },
- "heartbeat": "2026-11-29",
+ "heartbeat": "2026-12-06",
  "primed": [
   "earthquake_felt",
   "earthquake_local",
@@ -107,7 +107,5 @@
    "name": "Cempaka (查帕卡)"
   }
  },
- "warnings": [
-  "陸上強風特報"
- ]
+ "warnings": []
 }
