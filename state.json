@@ -75,23 +75,23 @@
  "health": {
   "earthquake_felt": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "earthquake_local": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "typhoon_track": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "typhoon_warning": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "weather_warnings": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   }
  },
  "heartbeat": "2026-12-14",
@@ -113,6 +113,7 @@
   }
  },
  "warnings": [
+  "大雨特報",
   "陸上強風特報"
  ]
 }
